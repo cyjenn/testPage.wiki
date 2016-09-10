@@ -5,7 +5,7 @@
 <h1>Please click the content that you are interested in. </h1><hr>
 <table border = "1">
 	<tr>
-        <td><a href="https://github.com/cyjenn/testPage/wiki/separatePage">a</a></td>
+        <td><a href="https://github.com/cyjenn/testPage/wiki/separatePage">1</a></td>
 	<td>2</td> 
 	<td>3</td> 
 	<td>4</td>
