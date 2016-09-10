@@ -1,14 +1,12 @@
-<!DOCTYPE>
 <html>
 <title>TestPage</title>
-<head>TestPage</head>
 <hr>
 
 <body>
 <h1>Please click the content that you are interested in. </h1>
 <table border = "1">
 	<tr> 
-	<td>a</td> 
+	<td>1</td> 
 	<td>2</td> 
 	<td>3</td> 
 	<td>4</td>
