@@ -1,12 +1,12 @@
 <html>
-<title>TestPage</title>
-<hr>
+<title></title>
 
 <body>
-<h1>Please click the content that you are interested in. </h1>
+<h1>Please click the content that you are interested in. </h1><hr>
 <table border = "1">
-	<tr> 
-	<td>1</td> 
+	<tr>
+        <td><a href="/index.html">a</a></td>
+	<td></td> 
 	<td>2</td> 
 	<td>3</td> 
 	<td>4</td>
